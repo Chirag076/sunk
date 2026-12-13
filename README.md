@@ -18,9 +18,9 @@ Most screen time tools rely on **locking or blocking** apps after a limit. In pr
 
 Sunk takes a different approach: **real-time screen time awareness without blocking.**
 
-- **Live floating timer pill:** Sits over Instagram, YouTube, Reddit, X, or any app you choose and counts to the second. Tap to toggle between **this visit** and **today's total**. Press and hold to hide for the current visit. Drag anywhere.
+- **Compact, instant floating timer pill:** Smaller than bulky overlays and appears immediately when Instagram, YouTube, Reddit, or Facebook opens (zero 1-second startup delay). Counts to the second; tap to toggle between **this visit** and **today's total**. Press and hold to hide for the current visit. Drag anywhere.
 - **Peek mode:** Show the pill for 30 seconds every 3, 5, or 10 minutes instead of continuously. Near your daily goal it peeks more often; past your goal, it stays on.
-- **Daily goals & streaks:** Set a daily limit per app. The pill turns amber near your goal and red past it with one gentle buzz—never a block. One missed day per week is forgiven on streaks.
+- **Per-app & whole-phone daily goals, unlocks & streaks:** Set a daily limit per app (pill turns amber near your goal and red past it with one gentle buzz—never a block) plus a whole-phone daily goal with an alert and daily unlock count (`v0.10.1`). One missed day per week is forgiven on streaks.
 - **Reels & Shorts swipe counter:** Approximate swipe count without requesting Android Accessibility access.
 - **Nightly & weekly receipts:** Printed-paper summary around 9:30 pm (kept 7 days free, 90 days Pro) plus Sunday weekly receipts (Pro).
 - **Four home-screen widgets:** Buoy, Waterline, mini Receipt, and Week.
@@ -29,7 +29,7 @@ Sunk takes a different approach: **real-time screen time awareness without block
 ## Pricing & Free Pro
 
 - **Free forever:** 1 app of your choice, exact live numbers, daily goal & streak, swipe counter, 7 days of receipts, shareable receipt image, Buoy & Waterline widgets for that app. No ads, no account.
-- **Pro:** Every app on your phone, 90-day receipts, weekly Sunday receipts, all 4 widgets. ₹49/month ($1.99) or ₹349/year ($12.99) with a **7-day free trial** on Google Play, or ₹999 ($29.99) once for lifetime.
+- **Pro:** Every app on your phone, 90-day receipts, weekly Sunday receipts, all 4 widgets. ₹49/month ($1.99) or ₹349/year ($9.99) with a **7-day free trial** on Google Play, or **₹799 ($19.99) once** for lifetime.
 - **Earn Pro without paying:** Complete a 7-day challenge, share a nightly receipt, invite a friend, or claim the in-app loyalty week. Rules: https://sunk.evrrun.com/free-pro
 
 ## Documentation
