@@ -20,7 +20,7 @@ Sunk takes a different approach: **real-time screen time awareness without block
 
 - **Compact, instant floating timer pill:** Smaller than bulky overlays and appears immediately when Instagram, YouTube, Reddit, or Facebook opens (zero 1-second startup delay). Counts to the second; tap to toggle between **this visit** and **today's total**. Press and hold to hide for the current visit. Drag anywhere.
 - **Peek mode:** Show the pill for 30 seconds every 3, 5, or 10 minutes instead of continuously. Near your daily goal it peeks more often; past your goal, it stays on.
-- **Per-app & whole-phone daily goals, unlocks & streaks:** Set a daily limit per app (pill turns amber near your goal and red past it with one gentle buzz—never a block) plus a whole-phone daily goal with an alert and daily unlock count (`v0.10.1`). One missed day per week is forgiven on streaks.
+- **Per-app & whole-phone daily goals, unlocks & streaks:** Set a daily limit per app (pill turns amber near your goal and red past it with one gentle buzz—never a block) plus a whole-phone daily goal with an alert, daily unlock count, first unlock time, and `Watched | Phone` tabs with 1-tap `+ Watch` (`v0.10.1–0.10.4`). One missed day per week is forgiven on streaks.
 - **Reels & Shorts swipe counter:** Approximate swipe count without requesting Android Accessibility access.
 - **Nightly & weekly receipts:** Printed-paper summary around 9:30 pm (kept 7 days free, 90 days Pro) plus Sunday weekly receipts (Pro).
 - **Four home-screen widgets:** Buoy, Waterline, mini Receipt, and Week.
